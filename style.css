@@ -1,0 +1,90 @@
+/* Paleta de colores */
+:root {
+  --primario: #2e8b57; /* Verde salud */
+  --secundario: #f4a261; /* Naranja energía */
+  --fondo: #fdfdfd; 
+  --texto: #333;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--fondo);
+  color: var(--texto);
+  line-height: 1.6;
+}
+
+/* Encabezado */
+header {
+  background: var(--primario);
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+header .logo {
+  width: 32px;
+  vertical-align: middle;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: var(--secundario);
+}
+
+/* Secciones */
+section {
+  padding: 40px;
+  text-align: center;
+}
+
+button {
+  padding: 10px 15px;
+  background: var(--secundario);
+  border: none;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.3s, background 0.3s;
+  border-radius: 5px;
+}
+
+button:hover {
+  background: #e76f51;
+  transform: scale(1.1);
+}
+
+/* Footer */
+footer {
+  background: var(--primario);
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+/* Oculto */
+.oculto {
+  display: none;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  nav {
+    display: flex;
+    flex-direction: column;
+  }
+  nav a {
+    margin: 5px 0;
+  }
+}
